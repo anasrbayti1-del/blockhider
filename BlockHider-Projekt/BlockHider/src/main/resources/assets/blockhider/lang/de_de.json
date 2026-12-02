@@ -1,0 +1,28 @@
+{
+	"key.category.blockhider.main": "Block Hider",
+	"key.blockhider.open_gui": "Liste versteckter Blöcke öffnen",
+	"key.blockhider.toggle_mode": "Rechtsklick-Verstecken an/aus",
+	"key.blockhider.hide_block": "Anvisierten Block verstecken (Zusatztaste)",
+
+	"blockhider.msg.hidden": "Block bei %s %s %s versteckt",
+	"blockhider.msg.nothing": "Kein Block zum Verstecken",
+	"blockhider.msg.mode_on": "Block Hider: Rechtsklick versteckt Blöcke",
+	"blockhider.msg.mode_off": "Block Hider: Rechtsklick ist wieder normal",
+
+	"blockhider.screen.title": "Versteckte Blöcke",
+	"blockhider.screen.search": "Suche (Block, Koordinaten, Dimension)",
+	"blockhider.screen.show": "Einblenden",
+	"blockhider.screen.reset_all": "Alle einblenden",
+	"blockhider.screen.empty": "In dieser Welt sind keine Blöcke versteckt.",
+	"blockhider.screen.no_match": "Keine passenden Blöcke.",
+	"blockhider.screen.page": "Seite %s / %s",
+	"blockhider.screen.confirm_title": "Alle versteckten Blöcke einblenden?",
+	"blockhider.screen.confirm_text": "Alle %s versteckten Blöcke dieser Welt bzw. dieses Servers werden wieder sichtbar.",
+
+	"blockhider.options.title": "Block-Hider-Einstellungen",
+	"blockhider.option.hide_on_right_click": "Rechtsklick versteckt Blöcke",
+	"blockhider.option.feedback": "Meldung in der Actionbar",
+	"blockhider.option.esp_protection": "ESP-Schutz (API)",
+	"blockhider.option.mark_hidden": "Versteckte Blöcke markieren",
+	"blockhider.option.suppress_particles": "Partikel unterdrücken"
+}

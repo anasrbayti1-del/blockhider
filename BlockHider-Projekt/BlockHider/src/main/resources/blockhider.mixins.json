@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "dev.blockhider.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"RenderSectionRegionMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

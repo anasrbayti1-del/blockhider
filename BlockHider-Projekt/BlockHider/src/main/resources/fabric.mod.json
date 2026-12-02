@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "blockhider",
+	"version": "${version}",
+	"name": "Block Hider",
+	"description": "Blendet einzelne, exakt ausgewaehlte Bloecke nur auf deinem Client aus. Mit Mod-Menu-Einstellungen und aenderbaren Tasten.",
+	"authors": [
+		"Block Hider"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.blockhider.BlockHiderClient"
+		],
+		"modmenu": [
+			"dev.blockhider.gui.BlockHiderModMenu"
+		]
+	},
+	"mixins": [
+		"blockhider.mixins.json",
+		"blockhider.compat.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}

@@ -1,0 +1,28 @@
+{
+	"key.category.blockhider.main": "Block Hider",
+	"key.blockhider.open_gui": "Open hidden blocks list",
+	"key.blockhider.toggle_mode": "Toggle right-click hiding",
+	"key.blockhider.hide_block": "Hide targeted block (extra key)",
+
+	"blockhider.msg.hidden": "Block hidden at %s %s %s",
+	"blockhider.msg.nothing": "No block to hide",
+	"blockhider.msg.mode_on": "Block Hider: right-click hides blocks",
+	"blockhider.msg.mode_off": "Block Hider: right-click is normal again",
+
+	"blockhider.screen.title": "Hidden Blocks",
+	"blockhider.screen.search": "Search (block, coordinates, dimension)",
+	"blockhider.screen.show": "Show",
+	"blockhider.screen.reset_all": "Show all",
+	"blockhider.screen.empty": "No blocks are hidden in this world.",
+	"blockhider.screen.no_match": "No matching blocks.",
+	"blockhider.screen.page": "Page %s / %s",
+	"blockhider.screen.confirm_title": "Show all hidden blocks?",
+	"blockhider.screen.confirm_text": "All %s hidden blocks of this world or server become visible again.",
+
+	"blockhider.options.title": "Block Hider Settings",
+	"blockhider.option.hide_on_right_click": "Right-click hides blocks",
+	"blockhider.option.feedback": "Action bar message",
+	"blockhider.option.esp_protection": "ESP protection (API)",
+	"blockhider.option.mark_hidden": "Mark hidden blocks",
+	"blockhider.option.suppress_particles": "Suppress particles"
+}

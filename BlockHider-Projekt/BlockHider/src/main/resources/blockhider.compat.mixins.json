@@ -1,0 +1,12 @@
+{
+	"required": false,
+	"package": "dev.blockhider.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ParticleEngineMixin",
+		"SodiumLevelSliceMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}
